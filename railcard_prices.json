@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T12:45:57.586537",
+  "last_updated": "2026-12-09T14:10:21.419167",
   "cards": [
     {
       "name": "Carte Avantage Jeune",
@@ -11,7 +11,7 @@
           "url": "https://www.sncf-connect.com/catalogue/description/carte-avantage-jeune",
           "promo": false,
           "available": true,
-          "timestamp": "2026-12-08T12:45:51.386943"
+          "timestamp": "2026-12-09T14:10:14.995691"
         },
         {
           "retailer": "Trainline",
@@ -20,7 +20,7 @@
           "promo": false,
           "available": true,
           "note": null,
-          "timestamp": "2026-12-08T12:45:57.580887"
+          "timestamp": "2026-12-09T14:10:21.414275"
         },
         {
           "retailer": "Régions (TER)",
@@ -29,7 +29,7 @@
           "promo": false,
           "available": false,
           "note": "Varie selon région",
-          "timestamp": "2026-12-08T12:45:57.586530"
+          "timestamp": "2026-12-09T14:10:21.419143"
         }
       ]
     },
@@ -43,7 +43,7 @@
           "url": "https://www.sncf-connect.com/catalogue/description/carte-avantage-adulte",
           "promo": false,
           "available": true,
-          "timestamp": "2026-12-08T12:45:52.675761"
+          "timestamp": "2026-12-09T14:10:16.310105"
         },
         {
           "retailer": "Trainline",
@@ -52,7 +52,7 @@
           "promo": false,
           "available": true,
           "note": null,
-          "timestamp": "2026-12-08T12:45:57.583414"
+          "timestamp": "2026-12-09T14:10:21.416324"
         },
         {
           "retailer": "Régions (TER)",
@@ -61,7 +61,7 @@
           "promo": false,
           "available": false,
           "note": "Varie selon région",
-          "timestamp": "2026-12-08T12:45:57.586534"
+          "timestamp": "2026-12-09T14:10:21.419161"
         }
       ]
     },
@@ -75,7 +75,7 @@
           "url": "https://www.sncf-connect.com/catalogue/description/carte-avantage-senior",
           "promo": false,
           "available": true,
-          "timestamp": "2026-12-08T12:45:53.958171"
+          "timestamp": "2026-12-09T14:10:17.604936"
         },
         {
           "retailer": "Trainline",
@@ -84,7 +84,7 @@
           "promo": false,
           "available": true,
           "note": null,
-          "timestamp": "2026-12-08T12:45:57.585906"
+          "timestamp": "2026-12-09T14:10:21.418288"
         },
         {
           "retailer": "Régions (TER)",
@@ -93,7 +93,7 @@
           "promo": false,
           "available": false,
           "note": "Varie selon région",
-          "timestamp": "2026-12-08T12:45:57.586535"
+          "timestamp": "2026-12-09T14:10:21.419166"
         }
       ]
     }
