@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T15:26:32.725400",
+  "last_updated": "2026-12-14T16:46:55.014182",
   "cards": [
     {
       "name": "Carte Avantage Jeune",
@@ -11,8 +11,7 @@
           "url": "https://www.sncf-connect.com/catalogue/description/carte-avantage-jeune",
           "promo": false,
           "available": true,
-          "error": "403 Client Error: Forbidden for url: https://www.sncf-connect.com/catalogue/description/carte-avantage-jeune",
-          "timestamp": "2026-12-13T15:26:29.645490"
+          "timestamp": "2026-12-14T16:46:46.812301"
         },
         {
           "retailer": "Trainline",
@@ -21,7 +20,7 @@
           "promo": false,
           "available": true,
           "note": null,
-          "timestamp": "2026-12-13T15:26:32.721613"
+          "timestamp": "2026-12-14T16:46:55.007909"
         },
         {
           "retailer": "Régions (TER)",
@@ -30,7 +29,7 @@
           "promo": false,
           "available": false,
           "note": "Varie selon région",
-          "timestamp": "2026-12-13T15:26:32.725397"
+          "timestamp": "2026-12-14T16:46:55.014163"
         }
       ]
     },
@@ -45,7 +44,7 @@
           "promo": false,
           "available": true,
           "error": "403 Client Error: Forbidden for url: https://www.sncf-connect.com/catalogue/description/carte-avantage-adulte",
-          "timestamp": "2026-12-13T15:26:29.890064"
+          "timestamp": "2026-12-14T16:46:48.034789"
         },
         {
           "retailer": "Trainline",
@@ -54,7 +53,7 @@
           "promo": false,
           "available": true,
           "note": null,
-          "timestamp": "2026-12-13T15:26:32.723216"
+          "timestamp": "2026-12-14T16:46:55.010620"
         },
         {
           "retailer": "Régions (TER)",
@@ -63,7 +62,7 @@
           "promo": false,
           "available": false,
           "note": "Varie selon région",
-          "timestamp": "2026-12-13T15:26:32.725399"
+          "timestamp": "2026-12-14T16:46:55.014167"
         }
       ]
     },
@@ -78,7 +77,7 @@
           "promo": false,
           "available": true,
           "error": "403 Client Error: Forbidden for url: https://www.sncf-connect.com/catalogue/description/carte-avantage-senior",
-          "timestamp": "2026-12-13T15:26:30.126389"
+          "timestamp": "2026-12-14T16:46:48.290470"
         },
         {
           "retailer": "Trainline",
@@ -87,7 +86,7 @@
           "promo": false,
           "available": true,
           "note": null,
-          "timestamp": "2026-12-13T15:26:32.724810"
+          "timestamp": "2026-12-14T16:46:55.013307"
         },
         {
           "retailer": "Régions (TER)",
@@ -96,7 +95,7 @@
           "promo": false,
           "available": false,
           "note": "Varie selon région",
-          "timestamp": "2026-12-13T15:26:32.725400"
+          "timestamp": "2026-12-14T16:46:55.014180"
         }
       ]
     }
